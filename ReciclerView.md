@@ -1,4 +1,6 @@
 Agregar una clase del Objeto
+
+
 public class ListElement {
     public String color;
     public String ciudad;
@@ -11,14 +13,20 @@ public class ListElement {
         this.status = status;
         this.nombre = nombre;
     }
+
+
 ==================================================================
 
 En el Main declarar lo siguiente
+
+
 List<ListElement> elements;
     RecyclerView recyclerView;
     ListAdapter listAdapter;
 
 Hacer una lista de los objetos y enviarlos al adapter
+
+
  elements=new ArrayList<>();
         elements.add(new ListElement("#FF5C05","Cocinar","9:10","Retrasado"));
         elements.add(new ListElement("#18FF05","Limpiar","9:45","En espera"));
@@ -29,6 +37,7 @@ Hacer una lista de los objetos y enviarlos al adapter
         recyclerView.setHasFixedSize(true);
         recyclerView.setLayoutManager(new LinearLayoutManager(root.getContext()));
         recyclerView.setAdapter(listAdapter);
+
 
 =================================================================
 Hacer una clase Adapter
@@ -100,6 +109,7 @@ declarar el recicler view
         android:id="@+id/recViewFgmPorHacerLista"
         android:layout_width="match_parent"
         android:layout_height="match_parent" />
+
 
 =============================================
 Hacer un layout del item de la lista
